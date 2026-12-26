@@ -57,6 +57,20 @@ not an OSINT data provider.
 - Tests, CI and a limitations section are part of the deliverable.
 - No scraping claim without a source row and a timestamp.
 
+### Evidence-first OSINT / CTI
+
+- [evidence-ledger](https://github.com/trpelka/evidence-ledger) — `intel-core`
+  (public-register collection, quoted ledger, computed confidence, snapshot diff)
+  plus `proofdesk` (quote-backed claim audit and client packs). 110 tests.
+- [cti-radar](https://github.com/trpelka/cti-radar) — four small tools in one
+  place: 40-source catalog, extortion-claim corpus, 54 multilingual advisory
+  feeds, and target exposure + CISA KEV / EPSS priority. 16 tests.
+- [actor-dossier](https://github.com/trpelka/actor-dossier) — structured
+  threat-actor case files with evidence-linked assessments and ATT&CK IDs.
+- [reg-radar](https://github.com/trpelka/reg-radar) — NIS2 / DORA / CRA
+  regulatory feed monitoring with stateful change diffs and an obligation matrix.
+
+
 ## Contact
 
 Open an issue on any repository.
