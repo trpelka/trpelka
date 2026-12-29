@@ -74,8 +74,8 @@ not an OSINT data provider.
 ### Evidence capture and idea validation
 
 - [validation-kit](https://github.com/trpelka/validation-kit) - check a product
-  idea against recorded sources, dates, quotes and 'not found' searches; issue
-  a BOUNDED TEST / NOT ENOUGH EVIDENCE / DROP verdict with a stop rule. 23 tests.
+  idea against recorded sources, dates, quotes and 'not found' searches; require
+  demand_proof (payment or named buyer_request) before a BOUNDED TEST. 27 tests.
 - [browser-kit](https://github.com/trpelka/browser-kit) - config-driven page
   capture (screenshot, HTML, visible text, UTC time, HTTP status), field checks,
   locale QA and change diffs. 36 tests.
